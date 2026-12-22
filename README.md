@@ -1,8 +1,8 @@
-# AI Video & E-Commerce Agent Skills
+# LibTV Skills（社区精选重构版）
 
 <p align="center">
-  <strong>16 个开箱即用、跨平台通用的 AI 视频、短剧漫剧与电商带货 Agent Skills + 本地 CLI 工具链</strong><br/>
-  面向 <b>Claude Code · Cursor · Codex · Antigravity · OpenCode · OpenClaw</b>，零闭源平台锁定，纯本地可验证。
+  <strong>从 88,000+ LibTV 技能库深度筛洗与跨平台重构的 16 个高频 AI 视频、短剧漫剧与电商带货 Agent Skills + 本地 CLI 工具链</strong><br/>
+  非官方社区开源整理版 · 彻底剥离闭源云端耦合 · 面向 <b>Claude Code · Cursor · Codex · Antigravity · OpenCode · OpenClaw</b>，纯本地可验证。
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@
 3. **只有空泛口号，没有工程门禁**：口播字数超速、角色换镜崩脸、分镜越轴、MJ 参数写错全靠肉眼猜；
 4. **缺最能变现的实操赛道**：小红书爆款种草、千川 40+ 选题弹药库、详情页线框到长图、视频抽帧与配色反推往往缺失。
 
-**`ai-video-commerce-skills` 彻底重构并解决了以上所有问题：**
+**`libtv-skills`（社区精选重构版）彻底重构并解决了以上所有问题：**
 - **极简高密度**：全库仅保留 **16 个高频刚需核心 Skill**，每个 `SKILL.md` 控制在 100–200 行内（`<16 KB`），按需渐进加载 `references/`；
 - **100% 跨平台中立**：彻底剥离闭源云端依赖与硬编码路径，原生适配 Seedance 2.5/2.0（即梦）、可灵 Kling 3.0/4.0、Wan 3.0、MiniMax H3、Midjourney V8.2、Flux 与本地 FFmpeg；
 - **附带 16 个实测通过的本地 Python 工具**：覆盖口播语速密度校验、视频抽帧、K-means 配色提取、分镜 CSV 编译、角色锁表检查、病毒传播打分、MJ 提示词质检与声明式 EDL 本地剪辑；
@@ -45,22 +45,22 @@
 ### 方式 1：`npx skills` 一键安装（推荐，支持 Claude Code / Cursor / Codex / Antigravity / OpenCode）
 
 ```bash
-npx skills add wyun100/ai-video-commerce-skills
+npx skills add wyun100/libtv-skills
 ```
 
 ### 方式 2：Claude Code 插件市场安装
 
 ```bash
-/plugin marketplace add wyun100/ai-video-commerce-skills
-/plugin install ai-video-commerce-skills
+/plugin marketplace add wyun100/libtv-skills
+/plugin install libtv-skills
 ```
 
 ### 方式 3：Git 克隆到本地技能目录
 
 ```bash
 # 全局安装到 ~/.agents/skills 或 ~/.claude/skills
-git clone https://github.com/wyun100/ai-video-commerce-skills.git
-cp -r ai-video-commerce-skills/skills/* ~/.agents/skills/
+git clone https://github.com/wyun100/libtv-skills.git
+cp -r libtv-skills/skills/* ~/.agents/skills/
 ```
 
 ---
@@ -152,6 +152,6 @@ python scripts/validate_skills.py
 
 ## 开源声明与协议
 
-本仓库中的所有技能均以 **跨平台通用方法论** 重新提炼、结构化重构并经过工程校验，不含任何第三方闭源平台私有接口、云端凭据或未脱敏原始素材。
+本项目为 **非官方社区精选与跨平台开源重构版本**，与 LibTV 官方无任何隶属或授权关系。仓库中的所有技能均以 **跨平台通用方法论** 重新提炼、结构化重构并经过工程校验，不含任何第三方闭源平台私有接口、云端凭据或未脱敏原始打包搬运。
 
-本项目采用 [MIT License](LICENSE) 开源，欢迎 Star、Fork 与 PR 一起共建更好用的 AI 视频与电商创作者技能生态！
+本项目采用 [MIT License](LICENSE) 开源，欢迎 Star、Fork 与 PR 一起共建更好用的 AI 视频、短剧与电商创作者技能生态！

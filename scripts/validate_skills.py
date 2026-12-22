@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Automated quality gate for ai-video-commerce-skills.
+"""Automated quality gate for libtv-skills.
 
 Verifies:
 1. Exactly 16 standardized ASCII kebab-case skills under skills/.

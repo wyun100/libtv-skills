@@ -1,8 +1,8 @@
-# AI Video & E-Commerce Agent Skills
+# LibTV Skills (Community Curated Edition)
 
 <p align="center">
-  <strong>16 Cross-Platform Agent Skills & Local CLI Tools for AI Video, Short Drama, E-Commerce Ads, Xiaohongshu Seeding & FFmpeg Editing</strong><br/>
-  Built for <b>Claude Code · Cursor · Codex · Antigravity · OpenCode · OpenClaw</b> — zero proprietary lock-in, 100% locally verifiable.
+  <strong>16 Cross-Platform Agent Skills & Local CLI Tools Distilled from 88,000+ LibTV Skills for AI Video, Short Drama, E-Commerce Ads, Xiaohongshu Seeding & FFmpeg Editing</strong><br/>
+  Unofficial community-curated & refactored edition · Built for <b>Claude Code · Cursor · Codex · Antigravity · OpenCode · OpenClaw</b> — zero proprietary lock-in, 100% locally verifiable.
 </p>
 
 <p align="center">
@@ -29,11 +29,11 @@
 
 ```bash
 # 1. Install via npx skills (Claude Code, Cursor, Codex, Antigravity, OpenCode)
-npx skills add wyun100/ai-video-commerce-skills
+npx skills add wyun100/libtv-skills
 
 # 2. Or clone manually into your local skills directory
-git clone https://github.com/wyun100/ai-video-commerce-skills.git
-cp -r ai-video-commerce-skills/skills/* ~/.agents/skills/
+git clone https://github.com/wyun100/libtv-skills.git
+cp -r libtv-skills/skills/* ~/.agents/skills/
 ```
 
 ---
@@ -75,6 +75,8 @@ python scripts/validate_skills.py
 
 ---
 
-## License
+## Disclaimer & License
+
+This repository is an **unofficial, community-curated and platform-neutral refactored edition** with no affiliation with LibTV. All skills are distilled into clean, cross-platform methodologies without closed-platform APIs, credentials, or third-party raw dumps.
 
 Released under the [MIT License](LICENSE). Contributions, issues, and stars are welcome!

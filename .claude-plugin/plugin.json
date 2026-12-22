@@ -1,14 +1,16 @@
 {
-  "name": "ai-video-commerce-skills",
+  "name": "libtv-skills",
   "version": "1.0.0",
-  "description": "16 cross-platform Agent Skills & local CLI tools for AI short drama, e-commerce, Xiaohongshu seeding, Qianchuan ads, Seedance/MJ prompting, reverse prompting, and FFmpeg post-production.",
+  "description": "LibTV Skills (Community Curated) — 16 cross-platform Agent Skills & local CLI tools for AI short drama, e-commerce, Xiaohongshu seeding, Qianchuan ads, Seedance/MJ prompting, reverse prompting, and FFmpeg post-production.",
   "author": {
     "name": "wyun100",
     "url": "https://github.com/wyun100"
   },
-  "repository": "https://github.com/wyun100/ai-video-commerce-skills",
+  "repository": "https://github.com/wyun100/libtv-skills",
   "license": "MIT",
   "keywords": [
+    "libtv",
+    "libtv-skills",
     "agent-skills",
     "ai-video",
     "short-drama",
