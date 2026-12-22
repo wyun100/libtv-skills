@@ -1,0 +1,34 @@
+{
+  "pika": {
+    "syntax": "-ar 16:9 -motion <1-4> -gs <guidance> -neg \"...\"",
+    "style_note": "短句 + 逗号分隔关键词；镜头运动用 motion 参数"
+  },
+  "runway": {
+    "syntax": "自然语言长句 + camera: <movement>",
+    "style_note": "描述性句子，含主体、动作、镜头、光线"
+  },
+  "kling": {
+    "syntax": "中文自然语言；支持首尾帧描述",
+    "style_note": "主体 + 动作 + 环境 + 镜头"
+  },
+  "dreamina": {
+    "syntax": "中文关键词 + 自然语言混合；风格档位用\"风格\"参数",
+    "style_note": "主体 + 场景 + 风格 + 镜头；不要写 Pika 的 -motion 参数"
+  },
+  "doubao": {
+    "syntax": "中文自然语言，接近分镜脚本写法",
+    "style_note": "逐镜描述，含景别、机位、动作、台词"
+  },
+  "wenxin": {
+    "syntax": "中文自然语言，接近分镜脚本写法",
+    "style_note": "逐镜描述，含景别、机位、动作、台词"
+  },
+  "qwen": {
+    "syntax": "中文自然语言，接近分镜脚本写法",
+    "style_note": "逐镜描述，含景别、机位、动作、台词"
+  },
+  "generic": {
+    "syntax": "主体 + 动作 + 镜头 + 风格四要素",
+    "style_note": "不绑定平台参数，用户可自行套用"
+  }
+}

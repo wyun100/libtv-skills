@@ -1,0 +1,34 @@
+{
+  "name": "ai-video-commerce-skills",
+  "owner": {
+    "name": "wyun100",
+    "url": "https://github.com/wyun100"
+  },
+  "metadata": {
+    "description": "Cross-platform Agent Skills for AI short drama, e-commerce ads, Xiaohongshu seeding, Seedance/MJ prompting & local FFmpeg editing.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ai-video-commerce-skills",
+      "source": "./",
+      "description": "16 cross-platform Agent Skills & CLI tools for AI video, short drama, e-commerce, Xiaohongshu seeding & Seedance/MJ prompting.",
+      "version": "1.0.0",
+      "author": {
+        "name": "wyun100"
+      },
+      "homepage": "https://github.com/wyun100/ai-video-commerce-skills",
+      "repository": "https://github.com/wyun100/ai-video-commerce-skills",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "ai-video",
+        "short-drama",
+        "ecommerce",
+        "xiaohongshu",
+        "seedance",
+        "prompt-engineering"
+      ]
+    }
+  ]
+}
